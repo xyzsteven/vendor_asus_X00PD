@@ -10,7 +10,7 @@ and one changed file:
 It belongs in `vendor/asus/X00P` of the ROM source.
 
 The blobs come from ASUS firmware made for the 3.18 kernel. They are the property of ASUS, Qualcomm and their
-suppliers, so keep this repository private.
+suppliers, are not covered by an open source license, and are only meant for use on this phone.
 
 ## Credits
 
